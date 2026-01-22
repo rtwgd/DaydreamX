@@ -1,5 +1,6 @@
 {
   "name": "daydreamx",
+  "packageManager": "pnpm@9.1.0",
   "description": "",
   "version": "1.0.0",
   "type": "module",
